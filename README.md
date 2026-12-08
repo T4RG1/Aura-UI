@@ -4,7 +4,7 @@
   <img src="AURA-UI-preview.png" alt="AURA UI v1.2.0 preview" width="100%">
 </p>
 
-**AURA UI - Live Wallpaper & Dock** (v1.2.1, made by T4RG)
+**AURA UI - Live Wallpaper & Dock** (v1.2.2, made by T4RG)
 
 ## How to start
 

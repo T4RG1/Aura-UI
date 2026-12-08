@@ -4,7 +4,7 @@
   <img src="AURA-UI-preview.png" alt="AURA UI v1.2.0 preview" width="100%">
 </p>
 
-**AURA UI - Live Wallpaper & Dock** (v1.2.0, made by T4RG)
+**AURA UI - Live Wallpaper & Dock** (v1.2.1, made by T4RG)
 
 ## How to start
 
@@ -19,8 +19,8 @@ An **AURA UI** entry is created in the Start Menu automatically.
 
 ## Good to know
 
-- Closing the settings window does not stop the wallpaper.
-- Closing the app restores the normal Windows desktop and taskbar.
+- Closing the settings window hides it to the tray; the wallpaper and dock keep running.
+- To fully exit, right-click the AURA UI tray icon and select **Exit**. The normal Windows desktop and taskbar are restored automatically.
 - Wallpapers, videos, music, and sound are supported.
 - A first copy of an oversized video is cached in `%LOCALAPPDATA%\WinUIGallery\vcache` to save RAM.
 - Startup can be enabled in **Settings > General > Run at Windows startup**.
